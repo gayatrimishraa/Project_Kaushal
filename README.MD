@@ -9,130 +9,67 @@ The project follows a monorepo structure with both frontend and backend in a sin
 
 Tech Stack
 Frontend (React + Firebase Client SDK)
-
 React (Vite)
-
 Firebase Authentication
-
 Firestore client SDK
 
 ZegoCloud for:
-
 Video calling
-
 Real-time chat
-
 Whiteboard collaboration
-
-TailwindCSS (if used)
-
+TailwindCSS 
 Axios for API communication
 
 Backend (Express + Firebase Admin SDK)
-
 Node.js + Express
 
 Firebase Admin SDK for:
-
 Secure server-side operations
-
 Firestore access
-
 Authentication validation
-
 Custom skill-matching algorithm (hosted on backend)
-
 Firestore as database
-
 Firebase service account (secure, ignored using .gitignore)
 
-Folder Structure
-Project_Kaushal/
-│
-├── kaushal-frontend/                 # React + Firebase client
-│   ├── src/
-│   ├── public/
-│   ├── .env.example
-│   └── package.json
-│
-├── kaushal-backend/
-│   └── express-backend/              # Express + Firebase Admin
-│       ├── src/
-│       ├── .env.example
-│       ├── package.json
-│       └── serviceAccountKey.json (ignored)
-│
-└── README.md
-
-✅ Features
 🔹 1. Skill-Swapping System
-
 Users can:
-
 Add skills they can teach
-
 Add skills they want to learn
-
 Get matched with users based on a custom scoring algorithm
-
 View recommended matches sorted by compatibility
 
 🔹 2. Smart Matching Algorithm
-
 Backend calculates compatibility using:
-
 Skill overlap
-
 Skill priority
-
 User availability
-
 Location (optional)
-
 Weight-based scoring
 
 🔹 3. Real-Time Video Calling
-
 Powered by ZegoCloud:
-
 High-quality video call
-
 Multi-user sessions
-
 Real-time signaling
-
 Low latency
 
 🔹 4. Real-Time Chat
-
 In-call chat using Zego SDK for:
-
 Text messages
-
-Emojis (if enabled)
-
+Emojis
 Typing indicators
 
 🔹 5. Interactive Whiteboard
-
 Real-time whiteboard for collaboration using Zego UIKit:
-
 Draw
-
 Erase
-
 Highlight
-
 Share ideas visually
 
 🔹 6. Authentication & Profiles
-
 Firebase Auth (Frontend)
-
 Secure token verification using Firebase Admin (Backend)
-
 User profiles stored in Firestore
-
 Running the Project Locally
 1. Clone the Repository
 git clone https://github.com/gayatrimishraa/Project_Kaushal
